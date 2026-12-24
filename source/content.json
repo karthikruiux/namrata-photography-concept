@@ -1,0 +1,118 @@
+{
+ "name": "Namrata Photography",
+ "city": "Hyderabad",
+ "whatsapp": "",
+ "phone": "",
+ "address": "",
+ "mapLink": "",
+ "conceptNote": "Unofficial concept by KOVIRA Design. Sample photos.",
+ "intro": "Weddings, birthdays and the family in between. Hyderabad.",
+ "shoots": [
+  {
+   "id": "wedding",
+   "file": "weddings",
+   "name": "Weddings",
+   "one": "wedding",
+   "line": "Rituals, relatives and the quiet minutes between them.",
+   "covers": [
+    "Mehendi",
+    "Haldi",
+    "Pellikuthuru and pellikoduku",
+    "Muhurtham",
+    "Talambralu",
+    "Nikah",
+    "Vidaai",
+    "Family groups"
+   ]
+  },
+  {
+   "id": "prewedding",
+   "file": "pre-wedding",
+   "name": "Pre-wedding",
+   "one": "pre-wedding shoot",
+   "line": "The two of you, one place you like and good light.",
+   "covers": [
+    "City locations",
+    "Out-of-town locations",
+    "Traditional outfits",
+    "Casual outfits",
+    "Save-the-date photos"
+   ]
+  },
+  {
+   "id": "engagement",
+   "file": "engagements",
+   "name": "Engagements",
+   "one": "engagement",
+   "line": "The rings, the hands and both families in one frame.",
+   "covers": [
+    "Ring exchange",
+    "Couple portraits",
+    "Family groups",
+    "Decor",
+    "Guests"
+   ]
+  },
+  {
+   "id": "reception",
+   "file": "receptions",
+   "name": "Receptions",
+   "one": "reception",
+   "line": "The entrance, the stage and the dance floor.",
+   "covers": [
+    "Couple entrance",
+    "Stage portraits",
+    "Guests with the couple",
+    "Decor and lights",
+    "Music and dance"
+   ]
+  },
+  {
+   "id": "firstbirthday",
+   "file": "first-birthdays",
+   "name": "First birthdays",
+   "one": "first birthday",
+   "line": "One year old, one cake and everyone who came to see it.",
+   "covers": [
+    "Cake cutting",
+    "Portraits before the party",
+    "Parents and baby",
+    "Grandparents",
+    "Theme and decor"
+   ]
+  },
+  {
+   "id": "birthday",
+   "file": "birthdays",
+   "name": "Birthdays",
+   "one": "birthday",
+   "line": "Candles, friends and the first slice, at any age.",
+   "covers": [
+    "Cake cutting",
+    "Surprise entrance",
+    "Friends",
+    "Family groups",
+    "Decor"
+   ]
+  }
+ ],
+ "steps": [
+  [
+   "Check",
+   "Pick your dates and send a request on WhatsApp."
+  ],
+  [
+   "Plan",
+   "Agree on the people and moments that matter most."
+  ],
+  [
+   "Receive",
+   "Get your edited photos, ready to share or print."
+  ]
+ ],
+ "booking": {
+  "line": "See which days are free, then send a request on WhatsApp.",
+  "band": "See which days a photographer or videographer is free, then send a booking request on WhatsApp.",
+  "sample": "Sample calendar. The studio’s real dates come later."
+ }
+}
